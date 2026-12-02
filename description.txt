@@ -1,0 +1,15 @@
+Yêu cầu
+Xây dựng hệ thống tìm ảnh bằng câu mô tả. Chọn một nhu cầu tìm kiếm thực tế và thu thập 50 ảnh làm tập tìm kiếm. Ví dụ, nhập “bàn dài cạnh cửa sổ” để tìm trong bộ ảnh các góc học tập ở trường.
+
+Chuẩn bị 10 truy vấn. Trước khi chạy so sánh, ghi ID của các ảnh phù hợp với từng truy vấn. So sánh hai cách tìm kiếm, ví dụ tìm theo từ khóa và tìm theo ngữ nghĩa trên cùng bộ mô tả ảnh. Chạy hai phương pháp trên cùng bộ truy vấn, lưu 5 kết quả đầu và báo cáo Hit@5 (số truy vấn có ít nhất một ảnh đúng trong 5 kết quả đầu, trên tổng số 10 truy vấn).
+
+Bài nộp
+Mỗi nhóm 1–2 người cử một bạn nộp một tệp ZIP tại đây. Đăng ký thành viên tại HT2 28/11 – Đăng ký nhóm CS336. Tệp ZIP gồm:
+
+Mã nguồn hoặc notebook, kèm README ghi tên đề tài, thành viên và cách chạy.
+Bộ 50 ảnh và thông tin nguồn ảnh.
+Bảng 10 truy vấn, ID ảnh phù hợp, kết quả của hai phương pháp và nhận xét ngắn về một trường hợp hệ thống xử lý chưa tốt.
+Trình bày và demo
+Mỗi nhóm có 5 phút báo cáo trực tiếp. Giới thiệu bài toán, chạy hai truy vấn đã chuẩn bị, gồm một trường hợp làm tốt và một trường hợp còn hạn chế. Sau đó thử một truy vấn được thay đổi tại chỗ và giải thích thứ hạng kết quả.
+
+Có thể dùng AI, thư viện và mô hình có sẵn. Mỗi thành viên cần giải thích được ít nhất một lựa chọn kỹ thuật hoặc một kết quả của nhóm. Phần đánh giá tập trung vào cách trình bày bài toán, demo và giải thích kết quả thực tế.
