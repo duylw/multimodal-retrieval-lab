@@ -3,7 +3,8 @@
 ## Thông tin đề tài
 
 - **Đề tài:** Tìm kiếm ảnh món ăn và đồ uống Việt Nam bằng mô tả tiếng Anh.
-- **Thành viên:**23520368 Lương Quang Duy - 23521101 Trần Minh Nhất
+- **Thành viên:** Trần Minh Nhất - 23521101; Lương Quang Duy - 23520368.
+- **Nguồn ảnh:** [Điền nguồn ảnh hoặc đường dẫn bộ ảnh]. Ghi URL nguồn của từng ảnh vào cột `source_url` trong `data/metadata.csv`.
 
 ## Phương pháp
 
@@ -46,18 +47,8 @@ Lần đầu chạy hai model, máy cần tải model từ Hugging Face. Bộ ca
 ## Dữ liệu và đánh giá
 
 - 50 ảnh được gán ID duy nhất: `001–020` món ăn, `021–035` đồ uống, `036–050` đồ ăn nhanh.
-- `data/metadata.csv` lưu ID, đường dẫn, tên món và cột nguồn ảnh. **URL nguồn ảnh (GOOGLE)**, cần nhóm bổ sung trước khi nộp.
+- `data/metadata.csv` lưu ID, đường dẫn, tên món và cột `source_url` để ghi nguồn tương ứng của từng ảnh.
 - `data/queries.csv` có 10 truy vấn và ID ảnh phù hợp đã gán thủ công.
 - `results/comparison_table.md` chứa kết quả top 5 của cả hai phương pháp, Hit@5 và nhận xét case Q08.
 - Kết quả hiện tại trên 10 truy vấn: Florence-2 + BM25 đạt Hit@5 **8/10**; SigLIP 2 đạt **9/10**. Đây là đánh giá nhỏ với nhãn thủ công.
 - Q08 (“A dish or snack with no visible meat”) là case thất bại: cả hai phương pháp đều không trả ảnh phù hợp trong top 5. Truy vấn phủ định làm BM25 vẫn khớp các từ về thịt trong caption; SigLIP cũng không bảo đảm điều kiện “không có thịt”.
-
-## Đóng gói bài nộp
-
-Sau khi điền tên thành viên trong README và nguồn ảnh trong `data/metadata.csv`, chạy:
-
-```bash
-python src/package_submission.py
-```
-
-Script sẽ tạo `submission.zip` và dừng nếu thiếu nguồn ảnh hoặc file cần thiết.
