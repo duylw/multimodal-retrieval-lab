@@ -4,7 +4,7 @@
 
 - **Đề tài:** Tìm kiếm ảnh món ăn và đồ uống Việt Nam bằng mô tả tiếng Anh.
 - **Thành viên:** Trần Minh Nhất - 23521101; Lương Quang Duy - 23520368.
-- **Nguồn ảnh:** [Điền nguồn ảnh hoặc đường dẫn bộ ảnh]. Ghi URL nguồn của từng ảnh vào cột `source_url` trong `data/metadata.csv`.
+- **Nguồn ảnh:** GOOGLE.
 
 ## Phương pháp
 
