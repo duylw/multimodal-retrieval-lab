@@ -1,0 +1,654 @@
+{
+  "Q01": {
+    "query": "A green-colored drink",
+    "ground_truth": [
+      "028",
+      "030",
+      "032"
+    ],
+    "systems": {
+      "bm25_florence_synonyms": [
+        {
+          "id": "032",
+          "score": 5.2825658597471055,
+          "caption": "The image shows two glasses filled with a green smoothie on top of a white table, with two spoons in each glass. The smoothie appears to be a matcha latte, with a light green color and a creamy texture. The background of the image is a white wall."
+        },
+        {
+          "id": "049",
+          "score": 4.7583923169558435,
+          "caption": "The image shows three burritos sitting on top of aluminum foil on a table, with two glasses and a green plate in the background. The burrito in the center is filled with a variety of ingredients, including cheese, lettuce, tomatoes, and other vegetables."
+        },
+        {
+          "id": "031",
+          "score": 4.289774337235545,
+          "caption": "The image shows three glasses filled with different colored desserts on top of a table, with a spoon in each glass. The glasses are filled with a variety of colors, including green, yellow, and white. The background is slightly blurred, giving the image a dreamy feel."
+        },
+        {
+          "id": "024",
+          "score": 3.6542087009702318,
+          "caption": "The image shows a glass filled with a blueberry mojito on top of a wooden table, garnished with a few blueberries and a few mint leaves. The background is slightly blurred, giving the focus to the glass of drink."
+        },
+        {
+          "id": "027",
+          "score": 3.6542087009702318,
+          "caption": "The image shows a person holding a cup of cappuccino on top of a wooden table, with a cloth draped over the table. The person's hands are visible, and the cup is filled with a steaming hot beverage."
+        }
+      ],
+      "siglip2": [
+        {
+          "id": "032",
+          "score": 0.12705260515213013,
+          "caption": ""
+        },
+        {
+          "id": "030",
+          "score": 0.11687801778316498,
+          "caption": ""
+        },
+        {
+          "id": "024",
+          "score": 0.1128835529088974,
+          "caption": ""
+        },
+        {
+          "id": "031",
+          "score": 0.1125309020280838,
+          "caption": ""
+        },
+        {
+          "id": "028",
+          "score": 0.10404373705387115,
+          "caption": ""
+        }
+      ]
+    }
+  },
+  "Q02": {
+    "query": "A meat-filled sandwich or burger in bread",
+    "ground_truth": [
+      "002",
+      "037",
+      "042"
+    ],
+    "systems": {
+      "bm25_florence_synonyms": [
+        {
+          "id": "037",
+          "score": 6.061005672577389,
+          "caption": "The image shows a person holding a hamburger in their hands against a bright yellow background."
+        },
+        {
+          "id": "004",
+          "score": 6.043402026764317,
+          "caption": "The image shows a bowl of pho ga with meat and vegetables on a wooden table, accompanied by chopsticks. The bowl is filled with noodles, meat, and vegetables, and there is a jute bag in the background."
+        },
+        {
+          "id": "042",
+          "score": 5.293002722548196,
+          "caption": "The image shows a hot dog on a bun with mustard and ketchup on a white background. The hot dog is a combination of red and yellow colors, and the bun is a light brown color."
+        },
+        {
+          "id": "020",
+          "score": 4.682803256005263,
+          "caption": "The image shows a wooden table with a bowl of beef stew with mushrooms and bread on it. The stew is a rich, dark brown color and the mushrooms are a light brown. The bread is a golden brown and looks freshly baked. The aroma of the stew is tantalizing and inviting."
+        },
+        {
+          "id": "006",
+          "score": 3.196916493979539,
+          "caption": "The image shows a table topped with a variety of Korean food items, including rice, meat, vegetables, and chopsticks. There is also a cloth draped over the table, suggesting that the food is ready to be eaten."
+        }
+      ],
+      "siglip2": [
+        {
+          "id": "037",
+          "score": 0.11023534834384918,
+          "caption": ""
+        },
+        {
+          "id": "002",
+          "score": 0.09230996668338776,
+          "caption": ""
+        },
+        {
+          "id": "042",
+          "score": 0.08223788440227509,
+          "caption": ""
+        },
+        {
+          "id": "049",
+          "score": 0.050251688808202744,
+          "caption": ""
+        },
+        {
+          "id": "004",
+          "score": 0.044849056750535965,
+          "caption": ""
+        }
+      ]
+    }
+  },
+  "Q03": {
+    "query": "A hot bowl of noodles or pho",
+    "ground_truth": [
+      "004",
+      "045"
+    ],
+    "systems": {
+      "bm25_florence_synonyms": [
+        {
+          "id": "045",
+          "score": 16.282841149261028,
+          "caption": "The image shows a bowl of ramen with noodles and vegetables in it, sitting on a table with a spoon beside it. The background is slightly blurred, giving the focus to the bowl of noodles."
+        },
+        {
+          "id": "004",
+          "score": 9.818904895256058,
+          "caption": "The image shows a bowl of pho ga with meat and vegetables on a wooden table, accompanied by chopsticks. The bowl is filled with noodles, meat, and vegetables, and there is a jute bag in the background."
+        },
+        {
+          "id": "042",
+          "score": 8.344681794951,
+          "caption": "The image shows a hot dog on a bun with mustard and ketchup on a white background. The hot dog is a combination of red and yellow colors, and the bun is a light brown color."
+        },
+        {
+          "id": "005",
+          "score": 7.321795000080806,
+          "caption": "The image shows a table topped with a basket filled with a variety of food items, including a bowl of soup, lemons, leaves, and chilies. There is also a watermark on the image."
+        },
+        {
+          "id": "002",
+          "score": 5.980548232137455,
+          "caption": "The image shows two Vietnamese beef pho sandwiches on a wooden cutting board, accompanied by a bowl of dipping sauce. The sandwiches are filled with a variety of ingredients, including beef, lettuce, tomatoes, and onions, and are topped with a generous helping of sauce."
+        }
+      ],
+      "siglip2": [
+        {
+          "id": "004",
+          "score": 0.1554422676563263,
+          "caption": ""
+        },
+        {
+          "id": "045",
+          "score": 0.09979118406772614,
+          "caption": ""
+        },
+        {
+          "id": "015",
+          "score": 0.0776999294757843,
+          "caption": ""
+        },
+        {
+          "id": "003",
+          "score": 0.06796132028102875,
+          "caption": ""
+        },
+        {
+          "id": "013",
+          "score": 0.0671824961900711,
+          "caption": ""
+        }
+      ]
+    }
+  },
+  "Q04": {
+    "query": "A light stuffed bitter melon soup",
+    "ground_truth": [
+      "009"
+    ],
+    "systems": {
+      "bm25_florence_synonyms": [
+        {
+          "id": "042",
+          "score": 4.009909863072115,
+          "caption": "The image shows a hot dog on a bun with mustard and ketchup on a white background. The hot dog is a combination of red and yellow colors, and the bun is a light brown color."
+        },
+        {
+          "id": "005",
+          "score": 3.9177866872208265,
+          "caption": "The image shows a table topped with a basket filled with a variety of food items, including a bowl of soup, lemons, leaves, and chilies. There is also a watermark on the image."
+        },
+        {
+          "id": "038",
+          "score": 3.6682479249102746,
+          "caption": "The image shows a pile of potato chips sitting on top of a wooden table. The chips are golden-brown in color and appear to be freshly cooked. The table is a light wood color and the chips are arranged in a neat pile."
+        },
+        {
+          "id": "041",
+          "score": 3.556853490913129,
+          "caption": "The image shows a plate of french fries with ketchup on a table, accompanied by a fork and a napkin. The fries are golden-brown and crispy, and the ketchup is a deep red color. The plate is white and the table is a light wood color."
+        },
+        {
+          "id": "050",
+          "score": 3.5560563107874064,
+          "caption": "The image shows a bowl filled with sweet potatoes sitting on top of a table. The sweet potatoes are a golden-brown color and have a glossy sheen. The bowl is filled to the brim with the sweet potatoes, and the table is a light wood color."
+        }
+      ],
+      "siglip2": [
+        {
+          "id": "009",
+          "score": 0.1971469223499298,
+          "caption": ""
+        },
+        {
+          "id": "013",
+          "score": 0.06253935396671295,
+          "caption": ""
+        },
+        {
+          "id": "008",
+          "score": 0.05916653573513031,
+          "caption": ""
+        },
+        {
+          "id": "004",
+          "score": 0.05418763309717178,
+          "caption": ""
+        },
+        {
+          "id": "020",
+          "score": 0.05264528840780258,
+          "caption": ""
+        }
+      ]
+    }
+  },
+  "Q05": {
+    "query": "Crispy fried fast food",
+    "ground_truth": [
+      "038",
+      "039",
+      "040",
+      "041",
+      "043",
+      "050"
+    ],
+    "systems": {
+      "bm25_florence_synonyms": [
+        {
+          "id": "041",
+          "score": 5.703701667670834,
+          "caption": "The image shows a plate of french fries with ketchup on a table, accompanied by a fork and a napkin. The fries are golden-brown and crispy, and the ketchup is a deep red color. The plate is white and the table is a light wood color."
+        },
+        {
+          "id": "039",
+          "score": 4.015858768765604,
+          "caption": "The image shows a table topped with plates of spaghetti and fried chicken, along with glasses of drinks. The plates are filled with a variety of food items, including noodles, chicken, and other dishes. The glasses are filled to the brim with drinks, and the table is covered with a cloth."
+        },
+        {
+          "id": "040",
+          "score": 3.293711346533385,
+          "caption": "The image shows a person sitting at a table with a white plate topped with fried chicken covered in a red sauce. On the table there are also forks, tissue papers, and other objects."
+        },
+        {
+          "id": "047",
+          "score": 2.9429599666578565,
+          "caption": "The image shows three sausages on a white plate with a variety of vegetables, including lettuce, tomatoes, and cucumbers. The plate is filled with the savory sausage, which is a deep brown color, and the vegetables are a mix of green, red, and yellow."
+        },
+        {
+          "id": "008",
+          "score": 2.343906728821099,
+          "caption": "The image shows a white plate topped with a salad covered in chicken and vegetables. The chicken is cooked to perfection, with a golden-brown color and a crispy texture. The vegetables are a mix of greens, including lettuce, tomatoes, and cucumbers, and are arranged in a colorful and appetizing way. The plate is garnished with a sprinkle of sesame seeds, adding a nutty flavor to the dish."
+        }
+      ],
+      "siglip2": [
+        {
+          "id": "039",
+          "score": 0.109812892973423,
+          "caption": ""
+        },
+        {
+          "id": "040",
+          "score": 0.10552475601434708,
+          "caption": ""
+        },
+        {
+          "id": "041",
+          "score": 0.10509055852890015,
+          "caption": ""
+        },
+        {
+          "id": "037",
+          "score": 0.09207576513290405,
+          "caption": ""
+        },
+        {
+          "id": "018",
+          "score": 0.0890892967581749,
+          "caption": ""
+        }
+      ]
+    }
+  },
+  "Q06": {
+    "query": "A cold refreshing drink",
+    "ground_truth": [
+      "021",
+      "022",
+      "023",
+      "024",
+      "025",
+      "026",
+      "028",
+      "029",
+      "030",
+      "033",
+      "034",
+      "035"
+    ],
+    "systems": {
+      "bm25_florence_synonyms": [
+        {
+          "id": "033",
+          "score": 5.141977706134961,
+          "caption": "The image shows two mason jars filled with a refreshing peach iced tea, garnished with slices of peaches, mint leaves, and a straw. The jars are sitting on a cloth-covered table, with a jug of the same tea in the background. The background is slightly blurred, giving the image a dreamy feel."
+        },
+        {
+          "id": "024",
+          "score": 3.6542087009702318,
+          "caption": "The image shows a glass filled with a blueberry mojito on top of a wooden table, garnished with a few blueberries and a few mint leaves. The background is slightly blurred, giving the focus to the glass of drink."
+        },
+        {
+          "id": "027",
+          "score": 3.6542087009702318,
+          "caption": "The image shows a person holding a cup of cappuccino on top of a wooden table, with a cloth draped over the table. The person's hands are visible, and the cup is filled with a steaming hot beverage."
+        },
+        {
+          "id": "035",
+          "score": 2.8160272598330143,
+          "caption": "The image shows a glass of iced tea with ice cubes and two red and white striped straws placed on a black surface."
+        },
+        {
+          "id": "034",
+          "score": 2.447498827620214,
+          "caption": "The image shows two glasses of iced tea with lemon slices and ice cubes on a black surface, surrounded by leaves and flowers. The background is slightly blurred, giving the image a dreamy feel."
+        }
+      ],
+      "siglip2": [
+        {
+          "id": "035",
+          "score": 0.13129055500030518,
+          "caption": ""
+        },
+        {
+          "id": "024",
+          "score": 0.12433743476867676,
+          "caption": ""
+        },
+        {
+          "id": "033",
+          "score": 0.11472411453723907,
+          "caption": ""
+        },
+        {
+          "id": "034",
+          "score": 0.10439504683017731,
+          "caption": ""
+        },
+        {
+          "id": "029",
+          "score": 0.10257605463266373,
+          "caption": ""
+        }
+      ]
+    }
+  },
+  "Q07": {
+    "query": "A cup of coffee",
+    "ground_truth": [
+      "021",
+      "027"
+    ],
+    "systems": {
+      "bm25_florence_synonyms": [
+        {
+          "id": "027",
+          "score": 14.346436690632878,
+          "caption": "The image shows a person holding a cup of cappuccino on top of a wooden table, with a cloth draped over the table. The person's hands are visible, and the cup is filled with a steaming hot beverage."
+        },
+        {
+          "id": "030",
+          "score": 10.60611957099133,
+          "caption": "The image shows a person holding up a cup of green smoothie in front of a city skyline, with buildings, trees, and a clear blue sky in the background."
+        },
+        {
+          "id": "021",
+          "score": 5.077572732026914,
+          "caption": "The image shows two glasses of iced coffee sitting on top of a wooden table, with a person in the background. The glasses are filled with a dark liquid, likely coffee, and the background is slightly blurred, giving the image a dreamy feel."
+        },
+        {
+          "id": "032",
+          "score": 3.38861359822379,
+          "caption": "The image shows two glasses filled with a green smoothie on top of a white table, with two spoons in each glass. The smoothie appears to be a matcha latte, with a light green color and a creamy texture. The background of the image is a white wall."
+        },
+        {
+          "id": "046",
+          "score": 0.10950809791884564,
+          "caption": "The image shows a white plate topped with a variety of chocolate covered donuts. The donuts come in a range of colors, from light brown to dark brown, and are covered in a thick layer of melted chocolate. The plate is surrounded by a few sprigs of fresh herbs, adding a hint of greenery to the scene."
+        }
+      ],
+      "siglip2": [
+        {
+          "id": "027",
+          "score": 0.13528090715408325,
+          "caption": ""
+        },
+        {
+          "id": "021",
+          "score": 0.11561267077922821,
+          "caption": ""
+        },
+        {
+          "id": "025",
+          "score": 0.09478458017110825,
+          "caption": ""
+        },
+        {
+          "id": "030",
+          "score": 0.08908145129680634,
+          "caption": ""
+        },
+        {
+          "id": "035",
+          "score": 0.08484390377998352,
+          "caption": ""
+        }
+      ]
+    }
+  },
+  "Q08": {
+    "query": "A dish or snack with no visible meat",
+    "ground_truth": [
+      "011",
+      "017",
+      "038",
+      "041",
+      "043",
+      "046",
+      "050"
+    ],
+    "systems": {
+      "bm25_florence_synonyms": [
+        {
+          "id": "004",
+          "score": 4.564626995347604,
+          "caption": "The image shows a bowl of pho ga with meat and vegetables on a wooden table, accompanied by chopsticks. The bowl is filled with noodles, meat, and vegetables, and there is a jute bag in the background."
+        },
+        {
+          "id": "027",
+          "score": 3.7275781881253858,
+          "caption": "The image shows a person holding a cup of cappuccino on top of a wooden table, with a cloth draped over the table. The person's hands are visible, and the cup is filled with a steaming hot beverage."
+        },
+        {
+          "id": "006",
+          "score": 3.2499197431769673,
+          "caption": "The image shows a table topped with a variety of Korean food items, including rice, meat, vegetables, and chopsticks. There is also a cloth draped over the table, suggesting that the food is ready to be eaten."
+        },
+        {
+          "id": "018",
+          "score": 2.883189947493073,
+          "caption": "The image shows a white plate topped with three crab cakes covered in cheese and green onions. The crab cakes are golden brown in color and the cheese is melted and bubbling. The green onions are scattered around the plate, adding a pop of color to the dish."
+        },
+        {
+          "id": "008",
+          "score": 2.435459764997487,
+          "caption": "The image shows a white plate topped with a salad covered in chicken and vegetables. The chicken is cooked to perfection, with a golden-brown color and a crispy texture. The vegetables are a mix of greens, including lettuce, tomatoes, and cucumbers, and are arranged in a colorful and appetizing way. The plate is garnished with a sprinkle of sesame seeds, adding a nutty flavor to the dish."
+        }
+      ],
+      "siglip2": [
+        {
+          "id": "013",
+          "score": 0.1094677671790123,
+          "caption": ""
+        },
+        {
+          "id": "047",
+          "score": 0.10108599066734314,
+          "caption": ""
+        },
+        {
+          "id": "007",
+          "score": 0.09908262640237808,
+          "caption": ""
+        },
+        {
+          "id": "009",
+          "score": 0.09731706976890564,
+          "caption": ""
+        },
+        {
+          "id": "008",
+          "score": 0.09638529270887375,
+          "caption": ""
+        }
+      ]
+    }
+  },
+  "Q09": {
+    "query": "Vietnamese rice cakes or rolls served with fish sauce",
+    "ground_truth": [
+      "003",
+      "008",
+      "013",
+      "014",
+      "018"
+    ],
+    "systems": {
+      "bm25_florence_synonyms": [
+        {
+          "id": "003",
+          "score": 17.381276628286706,
+          "caption": "The image shows a plate with two spring rolls filled with shrimp and vegetables, accompanied by a bowl of dipping sauce. The plate is placed on a cloth, giving the image a homey feel."
+        },
+        {
+          "id": "009",
+          "score": 12.527239619696342,
+          "caption": "The image shows a white bowl filled with spring rolls covered in green vegetables and garnished with coriander leaves. The background is slightly blurred, giving the focus to the vibrant colors of the spring rolls."
+        },
+        {
+          "id": "002",
+          "score": 11.867690182137608,
+          "caption": "The image shows two Vietnamese beef pho sandwiches on a wooden cutting board, accompanied by a bowl of dipping sauce. The sandwiches are filled with a variety of ingredients, including beef, lettuce, tomatoes, and onions, and are topped with a generous helping of sauce."
+        },
+        {
+          "id": "014",
+          "score": 8.241593539969294,
+          "caption": "The image shows a white plate topped with shrimp and vegetables, accompanied by a bowl of dipping sauce. The plate is placed on a table, and the food is arranged in an aesthetically pleasing way."
+        },
+        {
+          "id": "013",
+          "score": 7.8150851278158475,
+          "caption": "The image shows a wooden table with a white plate on top of it, filled with a variety of food items such as pork and rice rolls. The plate is filled to the brim with the delicious-looking food, and the wooden table provides a rustic backdrop to the scene."
+        }
+      ],
+      "siglip2": [
+        {
+          "id": "013",
+          "score": 0.17890852689743042,
+          "caption": ""
+        },
+        {
+          "id": "008",
+          "score": 0.14345097541809082,
+          "caption": ""
+        },
+        {
+          "id": "014",
+          "score": 0.1368562877178192,
+          "caption": ""
+        },
+        {
+          "id": "003",
+          "score": 0.1306810826063156,
+          "caption": ""
+        },
+        {
+          "id": "007",
+          "score": 0.10996794700622559,
+          "caption": ""
+        }
+      ]
+    }
+  },
+  "Q10": {
+    "query": "Milk tea with black tapioca pearls",
+    "ground_truth": [
+      "025"
+    ],
+    "systems": {
+      "bm25_florence_synonyms": [
+        {
+          "id": "025",
+          "score": 13.199035792543896,
+          "caption": "The image shows two glasses of bubble tea on a wooden table, with a spoon resting on a napkin beside them. The glasses are filled with a creamy, light-colored liquid, likely the bubble tea, and there is a watermark on the image."
+        },
+        {
+          "id": "035",
+          "score": 10.021113769008615,
+          "caption": "The image shows a glass of iced tea with ice cubes and two red and white striped straws placed on a black surface."
+        },
+        {
+          "id": "034",
+          "score": 8.707330545855488,
+          "caption": "The image shows two glasses of iced tea with lemon slices and ice cubes on a black surface, surrounded by leaves and flowers. The background is slightly blurred, giving the image a dreamy feel."
+        },
+        {
+          "id": "029",
+          "score": 4.757708497847194,
+          "caption": "The image shows four glasses of iced tea with limes and mint leaves on a table. The glasses are filled with ice cubes and straws, and there is a plate of limes in the foreground. The background is slightly blurred, giving the image a dreamy feel."
+        },
+        {
+          "id": "033",
+          "score": 3.003267072702237,
+          "caption": "The image shows two mason jars filled with a refreshing peach iced tea, garnished with slices of peaches, mint leaves, and a straw. The jars are sitting on a cloth-covered table, with a jug of the same tea in the background. The background is slightly blurred, giving the image a dreamy feel."
+        }
+      ],
+      "siglip2": [
+        {
+          "id": "025",
+          "score": 0.15174227952957153,
+          "caption": ""
+        },
+        {
+          "id": "032",
+          "score": 0.08451250195503235,
+          "caption": ""
+        },
+        {
+          "id": "030",
+          "score": 0.08067883551120758,
+          "caption": ""
+        },
+        {
+          "id": "031",
+          "score": 0.07967837154865265,
+          "caption": ""
+        },
+        {
+          "id": "026",
+          "score": 0.06528070569038391,
+          "caption": ""
+        }
+      ]
+    }
+  }
+}

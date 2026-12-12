@@ -1,0 +1,25 @@
+# Python environments, bytecode, and local caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local model downloads and framework caches
+.cache/
+cache/
+models/
+checkpoints/
+hf_home/
+
+# Local app/runtime artifacts
+.DS_Store
+.streamlit/secrets.toml
+submission.zip
+*.log
+*.mp4
+*.mov
+*.tmp

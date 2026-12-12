@@ -1,0 +1,11 @@
+query_id,query_text,ground_truth_ids
+Q01,A green-colored drink,028;030;032
+Q02,A meat-filled sandwich or burger in bread,002;037;042
+Q03,A hot bowl of noodles or pho,004;045
+Q04,A light stuffed bitter melon soup,009
+Q05,Crispy fried fast food,038;039;040;041;043;050
+Q06,A cold refreshing drink,021;022;023;024;025;026;028;029;030;033;034;035
+Q07,A cup of coffee,021;027
+Q08,A dish or snack with no visible meat,011;017;038;041;043;046;050
+Q09,Vietnamese rice cakes or rolls served with fish sauce,003;008;013;014;018
+Q10,Milk tea with black tapioca pearls,025
